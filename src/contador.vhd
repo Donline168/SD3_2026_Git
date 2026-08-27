@@ -12,7 +12,7 @@ end entity;
 
 architecture rtl of contador is
   -- Parte 1, paso 4: cada integrante modifica ESTA misma linea con su propio valor de TOPE.
-  constant TOPE : unsigned(7 downto 0) := to_unsigned(255, 8);
+  constant TOPE : unsigned(7 downto 0) := to_unsigned(99, 8);
   signal cnt : unsigned(7 downto 0);
 begin
 
