@@ -1,0 +1,66 @@
+# Regla general: se versiona lo que se ESCRIBE (fuentes .vhd, testbenches,
+# constraints .ucf/.xdc, scripts). NO se versiona lo que la herramienta
+# GENERA a partir de eso: se puede regenerar cuando haga falta.
+
+# --- Xilinx ISE: productos de síntesis, implementación y reportes ---
+*.ngc
+*.ngd
+*.ngr
+*.ncd
+*.pcf
+*.bld
+*.bgn
+*.drc
+*.map
+*.mrp
+*.par
+*.pad
+*.ptwx
+*.syr
+*.twr
+*.twx
+*.unroutes
+*.xpi
+*.lso
+*.cmd_log
+*.log
+*.gise
+xst/
+_ngo/
+_xmsgs/
+iseconfig/
+xlnx_auto_0_xdb/
+
+# El bitstream también se regenera; en proyectos reales a veces se
+# archiva aparte, pero nunca en el repositorio de fuentes.
+*.bit
+
+# --- ISim ---
+*.wdb
+*.exe
+isim/
+fuse.log
+fuseRelaunch.cmd
+
+# --- ModelSim / GHDL ---
+work/
+*.wlf
+*.cf
+transcript
+*.vcd
+*.ghw
+
+# --- Vivado (por si alguno lo usa) ---
+*.jou
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+
+# --- Editores y sistema operativo ---
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
